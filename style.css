@@ -1,0 +1,64 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f8f9fa;
+    padding: 20px;
+}
+
+.container { max-width: 1100px; margin: auto; text-align: center; }
+
+/* Warna-warni Per Hari */
+.senin { border-top: 8px solid #ffadad; }
+.selasa { border-top: 8px solid #ffd6a5; }
+.rabu { border-top: 8px solid #fdffb6; }
+.kamis { border-top: 8px solid #caffbf; }
+.jumat { border-top: 8px solid #9bf6ff; }
+.sabtu { border-top: 8px solid #a0c4ff; }
+.minggu { border-top: 8px solid #bdb2ff; }
+
+.grid-jadwal {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    margin-top: 30px;
+}
+
+.card {
+    background: white;
+    border-radius: 15px;
+    padding-bottom: 20px;
+    box-shadow: 0 10px 20px rgba(0,0,0,0.05);
+    overflow: hidden;
+}
+
+.card-header {
+    padding: 15px;
+    font-weight: bold;
+    font-size: 1.2rem;
+    background: #fafafa;
+}
+
+.list-nama { 
+    list-style: none; padding: 0 20px; min-height: 100px; 
+    outline: none;
+}
+
+.list-nama li {
+    padding: 10px;
+    border-bottom: 1px solid #eee;
+    color: #555;
+}
+
+/* Style Form Login */
+#admin-section { margin-bottom: 20px; }
+input { padding: 8px; border-radius: 5px; border: 1px solid #ddd; margin: 2px; }
+button { 
+    padding: 8px 15px; cursor: pointer; border-radius: 5px; 
+    border: none; background: #2563eb; color: white;
+}
+
+.active-day {
+    box-shadow: 0 0 20px rgba(37, 99, 235, 0.3);
+    transform: translateY(-5px);
+}
+
+.editing { background: #fffde7; border: 2px dashed #fbc02d; }

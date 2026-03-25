@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Jadwal Piket Premium</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <div class="header">
+            <h1>✨ Jadwal Piket Ruangan ✨</h1>
+            <p id="current-date"></p>
+            
+            <div id="admin-section">
+                <button id="btn-login" onclick="showLogin()">Mode Admin 🔒</button>
+                <div id="login-form" style="display: none;">
+                    <input type="text" id="master-id" placeholder="ID Master">
+                    <input type="password" id="master-pw" placeholder="Password">
+                    <button onclick="checkLogin()">Masuk</button>
+                </div>
+                <button id="btn-logout" style="display: none;" onclick="logout()">Keluar & Simpan 💾</button>
+            </div>
+        </div>
+
+        <div class="grid-jadwal">
+            <div class="card senin" id="day-1">
+                <div class="card-header">Senin</div>
+                <ul class="list-nama" id="list-1"><li>Andi</li><li>Budi</li></ul>
+            </div>
+            <div class="card selasa" id="day-2">
+                <div class="card-header">Selasa</div>
+                <ul class="list-nama" id="list-2"><li>Dewi</li><li>Eko</li></ul>
+            </div>
+            <div class="card rabu" id="day-3">
+                <div class="card-header">Rabu</div>
+                <ul class="list-nama" id="list-3"><li>Gani</li><li>Hana</li></ul>
+            </div>
+            <div class="card kamis" id="day-4">
+                <div class="card-header">Kamis</div>
+                <ul class="list-nama" id="list-4"><li>Joko</li><li>Kiki</li></ul>
+            </div>
+            <div class="card jumat" id="day-5">
+                <div class="card-header">Jumat</div>
+                <ul class="list-nama" id="list-5"><li>Mira</li><li>Nano</li></ul>
+            </div>
+            <div class="card sabtu" id="day-6">
+                <div class="card-header">Sabtu</div>
+                <ul class="list-nama" id="list-6"><li>Pandi</li><li>Qori</li></ul>
+            </div>
+            <div class="card minggu" id="day-0">
+                <div class="card-header">Minggu</div>
+                <ul class="list-nama" id="list-0"><li>Libur</li></ul>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
